@@ -70,3 +70,17 @@ DOMAIN-SUFFIX,xuexi.cn
 DOMAIN-SUFFIX,yto.net.cn
 DOMAIN-SUFFIX,zju.edu.cn
 DOMAIN-SUFFIX,zto.com
+
+# Apple 中国大陆 / 云上贵州（GCBD）专属域
+# https://support.apple.com/en-us/101555
+# https://support.apple.com/zh-cn/HT208355
+DOMAIN-SUFFIX,apple-dns.cn
+DOMAIN-SUFFIX,apple-icloud.cn
+DOMAIN-SUFFIX,apple.cn
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,apzones.com
+DOMAIN-SUFFIX,cdn-apple.com.cn
+DOMAIN,gs-loc-cn.apple.com
+DOMAIN-SUFFIX,icloud-apple.cn
+DOMAIN-SUFFIX,icloud-content.com.cn
+DOMAIN-SUFFIX,icloud.com.cn
